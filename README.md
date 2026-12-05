@@ -117,9 +117,9 @@ Working with **Prof. Dennis Shasha** at NYU on a falsifiable question: can one o
 ## ⚡ Recently shipped
 
 <!--RECENT:START-->
-- **[LLMGateway](https://github.com/Jasmeet-011/LLMGateway)** · `feat: outage chart's legend reads "outage, 60 to 90 s" and a tick mar...` · 3 days ago
-- **[task-manager-api](https://github.com/Jasmeet-011/task-manager-api)** · `Add M8 transcript and combined transcript` · 11 days ago
-- **[Portfolio_Website](https://github.com/Jasmeet-011/Portfolio_Website)** · `evals: accept "does not state" and "aren't in the workspace"; report` · 22 days ago
+- **[LLMGateway](https://github.com/Jasmeet-011/LLMGateway)** · `feat: outage chart's legend reads "outage, 60 to 90 s" and a tick mar...` · 4 days ago
+- **[task-manager-api](https://github.com/Jasmeet-011/task-manager-api)** · `Add M8 transcript and combined transcript` · 12 days ago
+- **[Portfolio_Website](https://github.com/Jasmeet-011/Portfolio_Website)** · `evals: accept "does not state" and "aren't in the workspace"; report` · 23 days ago
 - **[AgentGuard](https://github.com/Jasmeet-011/AgentGuard)** · `README: fix small-sample wording; quality scores, not all scores, are...` · 1 month ago
 - **[FranchiseAds-Console](https://github.com/Jasmeet-011/FranchiseAds-Console)** · `docs: progress for the presentation fixes` · 1 month ago
 <!--RECENT:END-->
