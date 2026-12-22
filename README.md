@@ -117,8 +117,8 @@ Working with **Prof. Dennis Shasha** at NYU on a falsifiable question: can one o
 ## ⚡ Recently shipped
 
 <!--RECENT:START-->
-- **[LLMGateway](https://github.com/Jasmeet-011/LLMGateway)** · `docs: README's architecture diagram reads left to right` · 14 days ago
-- **[task-manager-api](https://github.com/Jasmeet-011/task-manager-api)** · `Add M8 transcript and combined transcript` · 28 days ago
+- **[LLMGateway](https://github.com/Jasmeet-011/LLMGateway)** · `docs: README's architecture diagram reads left to right` · 15 days ago
+- **[task-manager-api](https://github.com/Jasmeet-011/task-manager-api)** · `Add M8 transcript and combined transcript` · 29 days ago
 - **[Portfolio_Website](https://github.com/Jasmeet-011/Portfolio_Website)** · `evals: accept "does not state" and "aren't in the workspace"; report` · 1 month ago
 - **[AgentGuard](https://github.com/Jasmeet-011/AgentGuard)** · `README: fix small-sample wording; quality scores, not all scores, are...` · 1 month ago
 - **[FranchiseAds-Console](https://github.com/Jasmeet-011/FranchiseAds-Console)** · `docs: progress for the presentation fixes` · 1 month ago
