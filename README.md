@@ -117,8 +117,8 @@ Working with **Prof. Dennis Shasha** at NYU on a falsifiable question: can one o
 ## ⚡ Recently shipped
 
 <!--RECENT:START-->
-- **[neetcode-submissions](https://github.com/Jasmeet-011/neetcode-submissions)** · `Add: three-integer-sum - submission-3` · today
-- **[LLMGateway](https://github.com/Jasmeet-011/LLMGateway)** · `docs: README's architecture diagram reads left to right` · 16 days ago
+- **[neetcode-submissions](https://github.com/Jasmeet-011/neetcode-submissions)** · `Add: kth-smallest-integer-in-bst - submission-2` · today
+- **[LLMGateway](https://github.com/Jasmeet-011/LLMGateway)** · `docs: README's architecture diagram reads left to right` · 17 days ago
 - **[task-manager-api](https://github.com/Jasmeet-011/task-manager-api)** · `Add M8 transcript and combined transcript` · 1 month ago
 - **[Portfolio_Website](https://github.com/Jasmeet-011/Portfolio_Website)** · `evals: accept "does not state" and "aren't in the workspace"; report` · 1 month ago
 - **[AgentGuard](https://github.com/Jasmeet-011/AgentGuard)** · `README: fix small-sample wording; quality scores, not all scores, are...` · 1 month ago
