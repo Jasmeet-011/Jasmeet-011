@@ -1,138 +1,91 @@
-<!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=210&section=header&text=Jasmeet%20Singh%20Wadhwa&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20Backend%20Engineer%20%C2%B7%20NYU%20MS%20CS%20%2726%20%C2%B7%20New%20York&descSize=18&descAlignY=56&animation=fadeIn" alt="Jasmeet Singh Wadhwa" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=180&section=header&text=Jasmeet%20Singh%20Wadhwa&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20Backend%20Engineer%20%C2%B7%20NYU%20MS%20CS%20%2726%20%C2%B7%20New%20York&descSize=18&descAlignY=58&animation=fadeIn" alt="Jasmeet Singh Wadhwa, AI and backend engineer, New York" width="100%"/>
 </p>
 
-<!-- Typing tagline -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&lines=I+build+the+backend+that+makes+LLMs+behave.;Multi-agent+RAG%2C+with+evals+that+keep+it+honest.;One+API+in+front+of+Claude+and+Gemini.;Open+to+new+grad+AI+and+backend+roles." alt="Typing tagline"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&lines=I+build+the+backend+that+makes+LLMs+behave.;RAG+that+cites+its+sources+or+refuses.;One+API+in+front+of+Claude+and+Gemini.;Open+to+new+grad+AI+and+backend+roles." alt="I build the backend that makes LLMs behave"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jasmeet-singh-wadhwa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://portfolio-website-ten-kappa-14.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:jasmeetsingh5003@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:j.wadhwa.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
----
+**AI and backend engineer in New York City. MS CS, NYU Tandon '26. Open to full-time new grad roles.**
 
-## 🧑‍💻 `whoami`
-
-```python
-class Jasmeet:
-    role        = "AI / backend engineer"
-    based_in    = "New York City"
-    education   = ["MS CS, NYU Tandon '26 (3.9)", "BE CS, SRM Institute"]
-    building    = ["LLMGateway", "AgentGuard"]
-    research    = "Config-driven ops systems with Prof. Dennis Shasha @ NYU"
-    previously  = ["SWE Intern @ Qualitest: LLM prompt pipelines on COCO, an AI test-gen platform",
-                   "TA, Object-Oriented Programming @ NYU"]
-    certified   = ["AWS Solutions Architect Associate", "AWS Cloud Practitioner"]
-    published   = "IEEE: hybrid gradient boosting for dynamic pricing"
-    side_quest  = "Open an Indian rice bowl spot someday. Chipotle, but with real spice."
-    looking_for = "New grad AI engineer and backend roles"
-
-    def debug(self, bug):
-        return "it's always the output format"  # lesson from Qualitest
-```
+I build the backend around LLMs: retrieval, evals, failover, cost tracking. Then I measure whether each piece was worth adding.
 
 ---
 
-## 🚀 Things I've built
+## 🚀 Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🔀 [LLMGateway](https://github.com/Jasmeet-011/LLMGateway)
+
+One FastAPI service in front of Claude and Gemini, with auth, rate limits, caching, retries, a circuit breaker, provider fallback and per-attempt cost tracking.
+
+- **Served 100% of requests through a 30-second provider outage** with fallback on, and 0% with it off (k6 load test at 50 req/s, mock providers).
+- **Adds about 1 ms of latency at p50.**
+- Runs with one `docker compose up`. No API key needed.
+
+`Python` `FastAPI` `Postgres` `Redis` `Prometheus` `Docker`
+
+
 
 ### 🛡️ [AgentGuard](https://github.com/Jasmeet-011/AgentGuard)
-Multi-agent RAG over private docs: PDFs, Notion, Confluence, Slack exports. Researcher, Analyst, Critic and Executor agents reach tools through **MCP servers**, with hybrid search and re-ranking underneath.
 
-The part I care about most: its own **eval suite**. Faithfulness, context precision and recall, policy adherence, latency and cost, scored by LLM-as-judge against golden datasets.
-<!-- TODO: drop one real eval number here. It beats every adjective on this page. -->
+A research assistant for financial advisors that answers questions over SEC filings, cites a source for every sentence, and refuses when the documents don't have the answer.
 
-`Python` `MCP` `RAG` `LLM-as-judge`
+- LangGraph pipeline: policy guard, query decomposition, hybrid retrieval with reranking, generation, optional verifier.
+- **Every component can be switched off and measured** against 22 hand-verified questions. The verifier showed no gain, so it ships off by default.
+- Traces time, tokens and cost for every step.
 
-</td>
-<td width="50%" valign="top">
+`Python` `LangGraph` `Qdrant` `BM25` `Claude API` `Streamlit`
 
-### 🔀 [LLMGateway](https://github.com/Jasmeet-011/LLMGateway) &nbsp;🚧
-One FastAPI service in front of **Claude** and **Gemini**, so apps talk to a single API instead of juggling providers.
-<!-- TODO: name the 2 or 3 features you actually shipped (fallback, caching, rate limits, cost tracking...) -->
+### 📣 [FranchiseAds](https://github.com/Jasmeet-011/FranchiseAds)
 
-Being built right now. Watch the commits.
+A Spring Boot service that writes localized Google Ads copy for every location of a franchise brand, and only lets copy that passes strict rules reach human review.
 
-`Python` `FastAPI` `Claude API` `Gemini API`
+- **The validator decides, not the model.** Copy that breaks a rule gets one regeneration, then it's flagged and blocked from review.
+- **Every request's Claude phase is capped at 50 seconds**, retries included, and no database transaction stays open during a model call.
+- 344 tests run in CI, including integration tests on real Postgres.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🆘 [SilentSOS](https://github.com/Jasmeet-011/Silentsos)
-Emergency alerts for people who can't make a voice call. Sends a GPS-tagged SMS in under 10 seconds. Built at the **Google Cloud + Gemini Live API Hackathon** on a 2-person team; I led the backend.
-
-`Google ADK` `Gemini Live` `Claude Vision` `Twilio` `React Native`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎙️ [SynapseMeet](https://github.com/Jasmeet-011/SynapseMeet)
-Real-time meeting intelligence. Live transcripts stream over WebSockets and fan out through Redis Pub/Sub. Built solo, end to end.
-
-`FastAPI` `WebSockets` `Redis Pub/Sub` `Next.js`
-
-</td>
-</tr>
-</table>
-
-**Also:** [ChainLens](https://github.com/Jasmeet-011/On-Chain-Portfolio), cross-chain portfolio analytics for Aptos and Solana, built at the Aptos x NYU Builder Camp.
+`Java 21` `Spring Boot` `Postgres` `Flyway` `Testcontainers` `Docker` `Claude API`
 
 ---
 
-## 🔬 Research
+## 💼 Experience
 
-Working with **Prof. Dennis Shasha** at NYU on a falsifiable question: can one operations system serve many industries if every industry-specific rule lives in a swappable config pack? New vertical, new pack, zero new code. I'm stress-testing it on logistics, where shipments, line items and carriers make things messier.
+- **Software Developer, Tiny Archives** (Nov 2026 to present)
+- **Research, NYU, with Prof. Dennis Shasha.** Testing whether one operations system can serve many industries when every industry rule lives in config instead of code.
+- **Software Engineering Intern, Qualitest** (Jun to Aug 2025). Worked on LLM prompt pipelines for COCO, an AI test-generation platform. Fixed inconsistent test cases caused by malformed output entering the pipeline.
+- **Teaching Assistant, Object-Oriented Programming, NYU**
+
+**Published:** IEEE paper on hybrid gradient boosting for dynamic pricing
 
 ---
 
 ## 🧰 Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,fastapi,nodejs,react,nextjs&perline=9" alt="Languages and frameworks"/>
+  <img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,fastapi,spring,nodejs,react,nextjs&perline=10" alt="Python, Java, TypeScript, JavaScript, C++, FastAPI, Spring, Node.js, React, Next.js"/>
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=redis,mongodb,postgres,docker,aws,gcp,git,linux&perline=8" alt="Data and infra"/>
+  <img src="https://skillicons.dev/icons?i=redis,mongodb,postgres,docker,aws,gcp,git,linux&perline=8" alt="Redis, MongoDB, Postgres, Docker, AWS, GCP, Git, Linux"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API"/>
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/MCP-111111?style=flat-square" alt="MCP"/>
-  <img src="https://img.shields.io/badge/Google_ADK-34A853?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
-  <a href="https://www.credly.com/badges/0f2262c3-59d5-483b-8860-7b3e987382e3/public_url"><img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS SAA"/></a>
-  <a href="https://www.credly.com/badges/dd32cf7b-7572-4b7c-b2af-0c9050238123/public_url"><img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS CCP"/></a>
-</p>
-
----
-
-## ⚡ Recently shipped
-
-<!--RECENT:START-->
-- **[neetcode-submissions](https://github.com/Jasmeet-011/neetcode-submissions)** · `Add: kth-smallest-integer-in-bst - submission-2` · 3 days ago
-- **[LLMGateway](https://github.com/Jasmeet-011/LLMGateway)** · `docs: README's architecture diagram reads left to right` · 20 days ago
-- **[task-manager-api](https://github.com/Jasmeet-011/task-manager-api)** · `Add M8 transcript and combined transcript` · 1 month ago
-- **[Portfolio_Website](https://github.com/Jasmeet-011/Portfolio_Website)** · `evals: accept "does not state" and "aren't in the workspace"; report` · 1 month ago
-- **[AgentGuard](https://github.com/Jasmeet-011/AgentGuard)** · `README: fix small-sample wording; quality scores, not all scores, are...` · 1 month ago
-<!--RECENT:END-->
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jasmeet-011&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub streak"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph"/>
+  <a href="https://www.credly.com/badges/0f2262c3-59d5-483b-8860-7b3e987382e3/public_url"><img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Solutions Architect Associate"/></a>
+  <a href="https://www.credly.com/badges/dd32cf7b-7572-4b7c-b2af-0c9050238123/public_url"><img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Cloud Practitioner"/></a>
 </p>
 
 ---
 
 <p align="center">
   <b>Building something with LLMs that needs a solid backend? Let's talk.</b><br/>
-  📫 <a href="mailto:jasmeetsingh5003@gmail.com">jasmeetsingh5003@gmail.com</a>
+  📫 <a href="mailto:j.wadhwa.dev@gmail.com">j.wadhwa.dev@gmail.com</a>
 </p>
 
 <p align="center">
